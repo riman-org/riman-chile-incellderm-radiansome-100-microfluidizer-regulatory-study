@@ -861,5 +861,9 @@
       ],
       "conclusion": "Cette étude confirme que la crème Radiansome 100 Microfluidizer d'INCELLDERM de RIMAN Skincare occupe une position solide sur le marché chilien, portée principalement par l'étiquetage INCI descendant transparent et la technologie de microfluidisation validée. Bien que les métriques d'hydratation et d'absorption soient robustes, il est recommandé d'aborder les préoccupations relatives à la texture dans l'aridité extrême grâce à des guides d'utilisation localisés. La préférence écrasante pour les données réglementaires vérifiables (IDs de brevets, liens CPNP) suggère que les futures stratégies de marketing devraient prioriser les outils de vérification numérique pour combattre les peurs de contrefaçon et élever le Net Promoter Score au-delà de la ligne de base actuelle de +2,0."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
